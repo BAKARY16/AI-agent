@@ -1,0 +1,31 @@
+﻿# LLM et Agent Framework - Versions mises à jour
+langchain==0.3.12
+langchain-anthropic==0.3.6
+langchain-openai==0.2.14
+langgraph==0.2.60
+langchain-community==0.3.12
+
+# Hugging Face - API Inference GRATUITE
+huggingface-hub==0.26.5
+transformers==4.47.1
+
+# Fine-tuning et apprentissage automatique
+peft==0.13.2  # LoRA et autres méthodes de fine-tuning efficaces
+datasets==3.2.0  # Chargement et manipulation de datasets
+accelerate==1.2.1  # Optimisation de l'entraînement
+bitsandbytes==0.45.0  # Quantization 4-bit/8-bit pour économiser la mémoire
+torch==2.5.1  # PyTorch backend pour transformers
+
+# API Framework
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.5
+pydantic-settings==2.7.1
+
+# Outils et utilitaires
+python-dotenv==1.0.1
+httpx==0.28.1
+
+# Tests
+pytest==8.3.4
+pytest-asyncio==0.25.2

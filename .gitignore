@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+*.env
+.env
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Fichiers temporaires
+tmpclaude-*
+
+# Logs
+*.log
+logs/
+
+# Données sensibles
+data/interactions/
+Server/data/interactions/
+Server/Server/
+*.jsonl
+
+# Environnements virtuels Python
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Fichiers Windows
+nul
+Thumbs.db
+Desktop.ini
+
+# Cache Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Coverage
+.coverage
+htmlcov/
+
+# Distribution
+*.egg-info/
+dist/
+build/
+*.egg

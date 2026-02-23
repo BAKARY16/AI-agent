@@ -1,0 +1,35 @@
+# ===========================
+# UVCI AI Assistant - Backend Dependencies
+# ===========================
+
+# FastAPI Framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+python-multipart>=0.0.18
+
+# Pydantic for validation
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+
+# Hugging Face Integration
+huggingface-hub>=0.27.0
+transformers>=4.48.0
+
+# Groq Integration (RECOMMENDED - Ultra Fast & Free)
+groq>=0.4.0
+
+# HTTP Client
+httpx>=0.28.0
+
+# Environment Configuration
+python-dotenv>=1.0.0
+
+# Logging (built-in Python, no extra package needed)
+
+# Development & Testing (optional)
+pytest>=8.0.0
+pytest-asyncio>=0.25.0
+
+# CORS & Security
+python-jose[cryptography]>=3.3.0  # For JWT if needed later
+passlib[bcrypt]>=1.7.0  # For password hashing if needed later
